@@ -1,0 +1,103 @@
+/* Custom styles for DateRangePicker */
+.custom-day-picker {
+  font-size: 14px;
+}
+
+.custom-day-picker .rdp-months {
+  display: flex;
+  gap: 2rem;
+}
+
+.custom-day-picker .rdp-month {
+  flex: 0 0 auto;
+}
+
+.custom-day-picker .rdp-caption {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.custom-day-picker .rdp-caption_label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.custom-day-picker .rdp-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.custom-day-picker .rdp-nav_button {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.custom-day-picker .rdp-nav_button:hover {
+  background: #f5f5f5;
+}
+
+.custom-day-picker .rdp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.custom-day-picker .rdp-head_cell {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+  padding: 8px;
+  text-align: center;
+}
+
+.custom-day-picker .rdp-cell {
+  padding: 2px;
+}
+
+.custom-day-picker .rdp-day {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  font-size: 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-day-picker .rdp-day:hover:not(.rdp-day_selected) {
+  background: #f5f5f5;
+}
+
+.custom-day-picker .rdp-day_selected {
+  background: #2196F3 !important;
+  color: white !important;
+  font-weight: 500;
+}
+
+.custom-day-picker .rdp-day_range_start,
+.custom-day-picker .rdp-day_range_end {
+  background: #2196F3 !important;
+  color: white !important;
+}
+
+.custom-day-picker .rdp-day_range_middle {
+  background: #2196F3 !important;
+  color: white !important;
+}
+
+.custom-day-picker .rdp-day_outside {
+  color: #ccc;
+}
+
+.custom-day-picker .rdp-day_disabled {
+  color: #ccc;
+  cursor: not-allowed;
+}
